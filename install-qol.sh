@@ -37,10 +37,12 @@ add_entry() { # label repo id recommended
 # --- generated entries ---
 add_entry 'Last Session' https://github.com/asmyshlyaev177/omarchy-last-session.git io.github.asmyshlyaev177.last-session yes
 add_entry 'Update Center' https://github.com/liambeck99/omarchy-update-center.git liambeck99.update-center yes
+add_entry Settings https://github.com/ipkalid/omarchy-settings.git ipkalid.settings yes
 add_entry 'Media Controls + Album Art' https://github.com/crmne/omarchy-mpris.git crmne.mpris yes
 add_entry 'Detailed Weather' https://github.com/calebhat/omarchy-weather.git io.github.calebhat.weather yes
 add_entry Caffeine https://github.com/krongggggg/omarchy-caffeine.git io.github.krongggggg.caffeine no
 add_entry Calculator https://github.com/canclini/omarchy-calculator.git io.github.canclini.calculator no
+add_entry 'Clock & Agenda' https://github.com/axpico/omarchy-clock-agenda.git axpico.clock no
 add_entry Clockwork https://github.com/pjgeutjens/omarchy-clockwork.git io.github.pjgeutjens.clockwork no
 add_entry 'Battery Insights' https://github.com/aabulkhairov/omarchy-battery-insights.git aabulkhairov.battery-insights no
 add_entry 'Plugin Manager' https://github.com/juancasanueva/omarchy-plugin-manager.git io.github.juancasanueva.plugin-manager no

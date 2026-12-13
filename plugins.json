@@ -163,6 +163,15 @@
       "recommended": ["qol"]
     },
 {
+      "name": "Settings",
+      "id": "ipkalid.settings",
+      "repo": "https://github.com/ipkalid/omarchy-settings",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=ipkalid.settings",
+      "why": "One window for Wi-Fi, displays, appearance, the bar, plugins and the rest of Omarchy's settings, with search and undo; replaces hand-editing config files.",
+      "lists": ["qol"],
+      "recommended": ["qol"]
+    },
+{
       "name": "Media Controls + Album Art",
       "id": "crmne.mpris",
       "repo": "https://github.com/crmne/omarchy-mpris",
@@ -195,6 +204,15 @@
       "repo": "https://github.com/canclini/omarchy-calculator",
       "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.canclini.calculator",
       "why": "A Spotlight-style calculator that shows the result as you type and copies it on Enter; saves opening a whole calculator app for quick math.",
+      "lists": ["qol"],
+      "recommended": []
+    },
+{
+      "name": "Clock & Agenda",
+      "id": "axpico.clock",
+      "repo": "https://github.com/axpico/omarchy-clock-agenda",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=axpico.clock",
+      "why": "Turns the bar clock into a month calendar with a seven-day agenda and optional Google Calendar events; keeps your day visible without opening a browser.",
       "lists": ["qol"],
       "recommended": []
     },
