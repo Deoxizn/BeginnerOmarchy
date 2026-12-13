@@ -1,0 +1,265 @@
+{
+  "project": {
+    "name": "BeginnerOmarchy",
+    "github": "https://github.com/OWNER/BeginnerOmarchy"
+  },
+  "lists": {
+    "windows": {
+      "title": "Best for new users switching from Windows",
+      "script": "install-windows.sh"
+    },
+    "macos": {
+      "title": "Best for new users switching from macOS",
+      "script": "install-macos.sh"
+    },
+    "qol": {
+      "title": "Quality of life, makes daily usage easier in general",
+      "script": "install-qol.sh"
+    }
+  },
+  "plugins": [
+    {
+      "name": "Dock (OmaDock)",
+      "id": "omadock",
+      "repo": "https://github.com/thepathless/omadock",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=omadock",
+      "why": "Puts a familiar app dock on your desktop so you launch and switch apps by clicking icons; replaces the Windows taskbar.",
+      "lists": ["windows"],
+      "recommended": ["windows"]
+    },
+    {
+      "name": "Simple Start Menu",
+      "id": "io.github.librael-the-culprit.simple-start-menu",
+      "repo": "https://github.com/Librael-The-Culprit/omarchy-simple-start-menu",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.librael-the-culprit.simple-start-menu",
+      "why": "Gives you a Windows-style Start menu with app search, pinned apps, places and session controls; replaces the Start button.",
+      "lists": ["windows"],
+      "recommended": ["windows"]
+    },
+    {
+      "name": "Omarchy Menu Omni",
+      "id": "omarchy-menu-omni",
+      "repo": "https://github.com/filip-spaldon/omarchy-menu",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=omarchy-menu-omni",
+      "why": "Turns the Super key into one searchable launcher for apps, files, settings, calculator and conversions; replaces the Windows Start-menu search box.",
+      "lists": ["windows"],
+      "recommended": []
+    },
+    {
+      "name": "Clipboard Cards",
+      "id": "ggregoro.clipboard-cards",
+      "repo": "https://github.com/ggregoro/Omarchy-Clipboard-Cards",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=ggregoro.clipboard-cards",
+      "why": "Keeps a visual history of everything you copy with a preview panel, so you can paste an earlier clip; replaces the clipboard-history habit from Windows (Win+V) or a clipboard manager on macOS.",
+      "lists": ["windows", "macos"],
+      "recommended": ["windows", "macos"]
+    },
+    {
+      "name": "Hero Notification Center",
+      "id": "hero-notifications",
+      "repo": "https://github.com/pwn27sbx/omarchy-better-notifications",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=hero-notifications",
+      "why": "Groups notifications by app and keeps a searchable history with a Do Not Disturb switch; replaces the Windows Action Center.",
+      "lists": ["windows"],
+      "recommended": ["windows"]
+    },
+    {
+      "name": "Screenshot Clip",
+      "id": "slylem0.screenshot-clip",
+      "repo": "https://github.com/Slylem0/omarchy-screenshot-clip",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=slylem0.screenshot-clip",
+      "why": "Makes Print Screen copy the shot to the clipboard and shows a floating save, edit or close card; replaces the built-in screenshot tool on Windows and the screenshot-thumbnail workflow on macOS.",
+      "lists": ["windows", "macos"],
+      "recommended": ["windows"]
+    },
+    {
+      "name": "Altscape",
+      "id": "io.github.qempexe.altscape",
+      "repo": "https://github.com/qempexe/omarchy-altscape",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.qempexe.altscape",
+      "why": "Brings back a proper Alt+Tab overlay with live window previews in twelve layouts; replaces the Windows task switcher.",
+      "lists": ["windows"],
+      "recommended": ["windows"]
+    },
+    {
+      "name": "Omarchy Tray Bar",
+      "id": "io.github.manateelazycat.tray-bar",
+      "repo": "https://github.com/manateelazycat/omarchy-tray-bar",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.manateelazycat.tray-bar",
+      "why": "Shows every system tray icon directly in the bar so background apps stay visible at a glance; replaces the Windows system tray.",
+      "lists": ["windows"],
+      "recommended": []
+    },
+    {
+      "name": "Last Session",
+      "id": "io.github.asmyshlyaev177.last-session",
+      "repo": "https://github.com/asmyshlyaev177/omarchy-last-session",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.asmyshlyaev177.last-session",
+      "why": "Reopens the apps and windows you had running after a reboot, logout or crash; removes the friction of rebuilding your workspace every time.",
+      "lists": ["windows", "qol"],
+      "recommended": ["qol"]
+    },
+    {
+      "name": "macOS Style Dock",
+      "id": "macos.dock",
+      "repo": "https://github.com/ifubaraboye/omarchy-dock",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=macos.dock",
+      "why": "Adds a glassy, auto-hiding dock with pinned apps and an Alt+Tab app switcher; replaces the macOS Dock.",
+      "lists": ["macos"],
+      "recommended": ["macos"]
+    },
+    {
+      "name": "Spotlight",
+      "id": "io.github.maajix.spotlight",
+      "repo": "https://github.com/maajix/omarchy-spotlight",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.maajix.spotlight",
+      "why": "A Raycast-style launcher for apps, files, clipboard history, calculations and system toggles; replaces Spotlight (Cmd+Space).",
+      "lists": ["macos"],
+      "recommended": ["macos"]
+    },
+    {
+      "name": "Exposé",
+      "id": "expose.window-overview",
+      "repo": "https://github.com/kristofferR/omarchy-expose",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=expose.window-overview",
+      "why": "Shows every open window as a live preview from a hot corner or trackpad swipe; replaces Mission Control and Exposé.",
+      "lists": ["macos"],
+      "recommended": ["macos"]
+    },
+    {
+      "name": "Aerial",
+      "id": "reidenxerx.aerial",
+      "repo": "https://github.com/ReidenXerx/omarchy-aerial",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=reidenxerx.aerial",
+      "why": "A three-finger swipe up spreads out every window on the workspace like Mission Control; replaces the macOS trackpad gesture.",
+      "lists": ["macos"],
+      "recommended": []
+    },
+    {
+      "name": "Alt-Tab Switcher",
+      "id": "io.github.luwojtaszek.alt-tab",
+      "repo": "https://github.com/luwojtaszek/omarchy-alt-tab",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.luwojtaszek.alt-tab",
+      "why": "A macOS-style hold-and-cycle window switcher with previews that binds itself out of the box; replaces Cmd+Tab.",
+      "lists": ["macos"],
+      "recommended": ["macos"]
+    },
+    {
+      "name": "Accent Hold",
+      "id": "n1c01a5.accent-hold",
+      "repo": "https://github.com/n1c01a5/omarchy-accent-hold",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=n1c01a5.accent-hold",
+      "why": "Press and hold a letter to pick accented characters from a popup; replaces the macOS press-and-hold accent menu.",
+      "lists": ["macos"],
+      "recommended": []
+    },
+    {
+      "name": "Cursor Finder",
+      "id": "culcat.cursor-finder",
+      "repo": "https://github.com/culcat/CursorFinder",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=culcat.cursor-finder",
+      "why": "Shakes the pointer to enlarge it when you lose the cursor; replaces the macOS shake-to-find pointer.",
+      "lists": ["macos"],
+      "recommended": []
+    },
+    {
+      "name": "Stage Layout",
+      "id": "io.github.sulejman.stage",
+      "repo": "https://github.com/Sulejman/omarchy-stage",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.sulejman.stage",
+      "why": "Puts the focused window center-stage with the rest as side thumbnails; replaces macOS Stage Manager.",
+      "lists": ["macos"],
+      "recommended": []
+    },
+    {
+      "name": "Mini-Bar",
+      "id": "jmthomas00.minibar",
+      "repo": "https://github.com/JMThomas00/omarchy-mini-bar",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=jmthomas00.minibar",
+      "why": "Groups stray bar widgets into tidy pop-out strips so the top bar stays clean; replaces a cluttered macOS menu bar.",
+      "lists": ["macos"],
+      "recommended": []
+    },
+    {
+      "name": "Detailed Weather",
+      "id": "io.github.calebhat.weather",
+      "repo": "https://github.com/calebhat/omarchy-weather",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.calebhat.weather",
+      "why": "Puts a full weather panel with an interactive ten-day forecast on the bar; removes the daily friction of checking the weather in a browser.",
+      "lists": ["qol"],
+      "recommended": ["qol"]
+    },
+    {
+      "name": "Update Center",
+      "id": "liambeck99.update-center",
+      "repo": "https://github.com/liambeck99/omarchy-update-center",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=liambeck99.update-center",
+      "why": "Shows every pending system, AUR, Flatpak, mise and plugin update in one panel; removes the guesswork of when and what to update.",
+      "lists": ["qol"],
+      "recommended": ["qol"]
+    },
+    {
+      "name": "Media Controls + Album Art",
+      "id": "crmne.mpris",
+      "repo": "https://github.com/crmne/omarchy-mpris",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=crmne.mpris",
+      "why": "Adds play, pause, skip and live album art to the bar; saves reaching for the player window every time you change track.",
+      "lists": ["qol"],
+      "recommended": ["qol"]
+    },
+    {
+      "name": "OmaStats",
+      "id": "crmne.omastats",
+      "repo": "https://github.com/crmne/omastats",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=crmne.omastats",
+      "why": "A live CPU, GPU, memory, disk, network, temperature and battery monitor in the bar; makes it obvious when something is hogging the machine.",
+      "lists": ["qol"],
+      "recommended": ["qol"]
+    },
+    {
+      "name": "Calculator",
+      "id": "io.github.canclini.calculator",
+      "repo": "https://github.com/canclini/omarchy-calculator",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.canclini.calculator",
+      "why": "A Spotlight-style calculator that shows the result as you type and copies it on Enter; saves opening a whole calculator app for quick math.",
+      "lists": ["qol"],
+      "recommended": []
+    },
+    {
+      "name": "Clockwork",
+      "id": "io.github.pjgeutjens.clockwork",
+      "repo": "https://github.com/pjgeutjens/omarchy-clockwork",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.pjgeutjens.clockwork",
+      "why": "Stopwatch, countdown, alarm, intervals and Pomodoro in the bar; covers everyday timer jobs without reaching for your phone.",
+      "lists": ["qol"],
+      "recommended": []
+    },
+    {
+      "name": "Caffeine",
+      "id": "io.github.krongggggg.caffeine",
+      "repo": "https://github.com/krongggggg/omarchy-caffeine",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.krongggggg.caffeine",
+      "why": "A one-click stay-awake toggle for long downloads, builds or calls; stops the screen locking at the worst moment.",
+      "lists": ["qol"],
+      "recommended": []
+    },
+    {
+      "name": "Battery Insights",
+      "id": "aabulkhairov.battery-insights",
+      "repo": "https://github.com/aabulkhairov/omarchy-battery-insights",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=aabulkhairov.battery-insights",
+      "why": "Shows battery level, discharge rate and health history; makes it easy to notice a dying battery before it strands you.",
+      "lists": ["qol"],
+      "recommended": []
+    },
+    {
+      "name": "Plugin Manager",
+      "id": "io.github.juancasanueva.plugin-manager",
+      "repo": "https://github.com/juancasanueva/omarchy-plugin-manager",
+      "marketplace": "https://plugins.omarchy.org/plugin.html?id=io.github.juancasanueva.plugin-manager",
+      "why": "Browse, install, place, enable, update and remove plugins from the bar; makes managing everything from these lists painless.",
+      "lists": ["qol"],
+      "recommended": []
+    }
+  ]
+}
