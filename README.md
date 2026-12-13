@@ -56,19 +56,19 @@ Each script opens a `gum` checklist for its list only, with the recommended pick
 **Best for new users switching from Windows**
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/OWNER/BeginnerOmarchy/main/install-windows.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Deoxizn/BeginnerOmarchy/main/install-windows.sh)
 ```
 
 **Best for new users switching from macOS**
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/OWNER/BeginnerOmarchy/main/install-macos.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Deoxizn/BeginnerOmarchy/main/install-macos.sh)
 ```
 
 **Quality of life, makes daily usage easier in general**
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/OWNER/BeginnerOmarchy/main/install-qol.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Deoxizn/BeginnerOmarchy/main/install-qol.sh)
 ```
 
 Or from a local checkout:
@@ -79,7 +79,7 @@ bash install-macos.sh
 bash install-qol.sh
 ```
 
-The one-liners above assume the repo lives at `https://github.com/OWNER/BeginnerOmarchy` on the `main` branch. Replace `OWNER` with the account that hosts it (or run the scripts from a local checkout).
+The one-liners above assume the repo lives at `https://github.com/Deoxizn/BeginnerOmarchy` on the `main` branch. Replace `OWNER` with the account that hosts it (or run the scripts from a local checkout).
 
 ## Remove a plugin
 
