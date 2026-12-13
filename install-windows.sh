@@ -35,12 +35,12 @@ add_entry() { # label repo id recommended
 }
 
 # --- generated entries ---
-add_entry 'Dock (OmaDock)' https://github.com/thepathless/omadock.git omadock yes
 add_entry 'Simple Start Menu' https://github.com/Librael-The-Culprit/omarchy-simple-start-menu.git io.github.librael-the-culprit.simple-start-menu yes
+add_entry 'Dock (OmaDock)' https://github.com/thepathless/omadock.git omadock yes
 add_entry 'Clipboard Cards' https://github.com/ggregoro/Omarchy-Clipboard-Cards.git ggregoro.clipboard-cards yes
 add_entry 'Hero Notification Center' https://github.com/pwn27sbx/omarchy-better-notifications.git hero-notifications yes
-add_entry 'Screenshot Clip' https://github.com/Slylem0/omarchy-screenshot-clip.git slylem0.screenshot-clip yes
 add_entry Altscape https://github.com/qempexe/omarchy-altscape.git io.github.qempexe.altscape yes
+add_entry 'Screenshot Clip' https://github.com/Slylem0/omarchy-screenshot-clip.git slylem0.screenshot-clip yes
 add_entry 'Omarchy Tray Bar' https://github.com/manateelazycat/omarchy-tray-bar.git io.github.manateelazycat.tray-bar no
 add_entry 'Last Session' https://github.com/asmyshlyaev177/omarchy-last-session.git io.github.asmyshlyaev177.last-session no
 

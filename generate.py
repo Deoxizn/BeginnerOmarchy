@@ -265,11 +265,6 @@ def render_readme(data: dict) -> str:
         "bash install-qol.sh",
         "```",
         "",
-        "The one-liners above assume the repo lives at "
-        f"`{data['project']['github']}` on the `main` branch. Replace `OWNER` "
-        "with the account that hosts it (or run the scripts from a local "
-        "checkout).",
-        "",
         "## Remove a plugin",
         "",
         "List what is installed, then remove a plugin by its id:",
