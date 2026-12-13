@@ -40,12 +40,10 @@ add_entry 'Screenshot Clip' https://github.com/Slylem0/omarchy-screenshot-clip.g
 add_entry 'macOS Style Dock' https://github.com/ifubaraboye/omarchy-dock.git macos.dock yes
 add_entry Spotlight https://github.com/maajix/omarchy-spotlight.git io.github.maajix.spotlight yes
 add_entry 'Exposé' https://github.com/kristofferR/omarchy-expose.git expose.window-overview yes
-add_entry Aerial https://github.com/ReidenXerx/omarchy-aerial.git reidenxerx.aerial no
 add_entry 'Alt-Tab Switcher' https://github.com/luwojtaszek/omarchy-alt-tab.git io.github.luwojtaszek.alt-tab yes
 add_entry 'Accent Hold' https://github.com/n1c01a5/omarchy-accent-hold.git n1c01a5.accent-hold no
 add_entry 'Cursor Finder' https://github.com/culcat/CursorFinder.git culcat.cursor-finder no
 add_entry 'Stage Layout' https://github.com/Sulejman/omarchy-stage.git io.github.sulejman.stage no
-add_entry Mini-Bar https://github.com/JMThomas00/omarchy-mini-bar.git jmthomas00.minibar no
 
 choices=()
 for label in "${labels[@]}"; do

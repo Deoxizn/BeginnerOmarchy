@@ -39,7 +39,6 @@ add_entry 'Last Session' https://github.com/asmyshlyaev177/omarchy-last-session.
 add_entry 'Detailed Weather' https://github.com/calebhat/omarchy-weather.git io.github.calebhat.weather yes
 add_entry 'Update Center' https://github.com/liambeck99/omarchy-update-center.git liambeck99.update-center yes
 add_entry 'Media Controls + Album Art' https://github.com/crmne/omarchy-mpris.git crmne.mpris yes
-add_entry OmaStats https://github.com/crmne/omastats.git crmne.omastats yes
 add_entry Calculator https://github.com/canclini/omarchy-calculator.git io.github.canclini.calculator no
 add_entry Clockwork https://github.com/pjgeutjens/omarchy-clockwork.git io.github.pjgeutjens.clockwork no
 add_entry Caffeine https://github.com/krongggggg/omarchy-caffeine.git io.github.krongggggg.caffeine no

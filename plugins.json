@@ -37,15 +37,6 @@
       "recommended": ["windows"]
     },
     {
-      "name": "Omarchy Menu Omni",
-      "id": "omarchy-menu-omni",
-      "repo": "https://github.com/filip-spaldon/omarchy-menu",
-      "marketplace": "https://plugins.omarchy.org/plugin.html?id=omarchy-menu-omni",
-      "why": "Turns the Super key into one searchable launcher for apps, files, settings, calculator and conversions; replaces the Windows Start-menu search box.",
-      "lists": ["windows"],
-      "recommended": []
-    },
-    {
       "name": "Clipboard Cards",
       "id": "ggregoro.clipboard-cards",
       "repo": "https://github.com/ggregoro/Omarchy-Clipboard-Cards",
@@ -127,15 +118,6 @@
       "recommended": ["macos"]
     },
     {
-      "name": "Aerial",
-      "id": "reidenxerx.aerial",
-      "repo": "https://github.com/ReidenXerx/omarchy-aerial",
-      "marketplace": "https://plugins.omarchy.org/plugin.html?id=reidenxerx.aerial",
-      "why": "A three-finger swipe up spreads out every window on the workspace like Mission Control; replaces the macOS trackpad gesture.",
-      "lists": ["macos"],
-      "recommended": []
-    },
-    {
       "name": "Alt-Tab Switcher",
       "id": "io.github.luwojtaszek.alt-tab",
       "repo": "https://github.com/luwojtaszek/omarchy-alt-tab",
@@ -172,15 +154,6 @@
       "recommended": []
     },
     {
-      "name": "Mini-Bar",
-      "id": "jmthomas00.minibar",
-      "repo": "https://github.com/JMThomas00/omarchy-mini-bar",
-      "marketplace": "https://plugins.omarchy.org/plugin.html?id=jmthomas00.minibar",
-      "why": "Groups stray bar widgets into tidy pop-out strips so the top bar stays clean; replaces a cluttered macOS menu bar.",
-      "lists": ["macos"],
-      "recommended": []
-    },
-    {
       "name": "Detailed Weather",
       "id": "io.github.calebhat.weather",
       "repo": "https://github.com/calebhat/omarchy-weather",
@@ -204,15 +177,6 @@
       "repo": "https://github.com/crmne/omarchy-mpris",
       "marketplace": "https://plugins.omarchy.org/plugin.html?id=crmne.mpris",
       "why": "Adds play, pause, skip and live album art to the bar; saves reaching for the player window every time you change track.",
-      "lists": ["qol"],
-      "recommended": ["qol"]
-    },
-    {
-      "name": "OmaStats",
-      "id": "crmne.omastats",
-      "repo": "https://github.com/crmne/omastats",
-      "marketplace": "https://plugins.omarchy.org/plugin.html?id=crmne.omastats",
-      "why": "A live CPU, GPU, memory, disk, network, temperature and battery monitor in the bar; makes it obvious when something is hogging the machine.",
       "lists": ["qol"],
       "recommended": ["qol"]
     },
@@ -248,7 +212,7 @@
       "id": "aabulkhairov.battery-insights",
       "repo": "https://github.com/aabulkhairov/omarchy-battery-insights",
       "marketplace": "https://plugins.omarchy.org/plugin.html?id=aabulkhairov.battery-insights",
-      "why": "Shows battery level, discharge rate and health history; makes it easy to notice a dying battery before it strands you.",
+      "why": "On a laptop, shows battery level, discharge rate and health history; makes it easy to notice a dying battery before it strands you.",
       "lists": ["qol"],
       "recommended": []
     },

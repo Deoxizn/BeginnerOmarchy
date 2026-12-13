@@ -234,6 +234,10 @@ def render_readme(data: dict) -> str:
         lines.append("")
 
     lines += [
+        "> Update Center tracks updates for software you already have (system, AUR, "
+        "Flatpak, mise and plugins); Plugin Manager is for browsing, installing and "
+        "removing plugins themselves.",
+        "",
         "## Install",
         "",
         "Each script opens a `gum` checklist for its list only, with the "
